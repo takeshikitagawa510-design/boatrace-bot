@@ -20,5 +20,29 @@
       "5-164-1643",
       "6-154-1543"
     ]
+  },
+  "20261129_多摩川_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 5,
+    "venue_jp": "多摩川",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-146-1463",
+      "4-126-1263"
+    ]
+  },
+  "20261129_多摩川_5_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 5,
+    "venue_jp": "多摩川",
+    "date": "20261129",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-4",
+      "1-2-6",
+      "1-4-2",
+      "1-6-2"
+    ]
   }
 }
