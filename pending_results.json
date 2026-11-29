@@ -53,5 +53,16 @@
       "4-165-1653",
       "6-145-1453"
     ]
+  },
+  "20261129_尼崎_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 4,
+    "venue_jp": "尼崎",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "4-162-1623",
+      "6-142-1423"
+    ]
   }
 }
