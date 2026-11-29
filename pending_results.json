@@ -21,19 +21,6 @@
       "6-154-1543"
     ]
   },
-  "20261129_徳山_5_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tokuyama",
-    "rno": 5,
-    "venue_jp": "徳山",
-    "date": "20261129",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-3-2",
-      "1-3-6",
-      "1-2-3",
-      "1-6-3"
-    ]
-  },
   "20261129_戸田_1_rate": {
     "clean_url": "https://boatrace-shinsum.com/toda",
     "rno": 1,
@@ -43,6 +30,39 @@
     "recommended_combos": [
       "2-154-1546",
       "5-124-1246"
+    ]
+  },
+  "20261129_tokoname_sg_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname_sg",
+    "rno": 2,
+    "venue_jp": "tokoname_sg",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-456-4561",
+      "4-356-3561"
+    ]
+  },
+  "20261129_常滑_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 2,
+    "venue_jp": "常滑",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-456-4561",
+      "4-356-3561"
+    ]
+  },
+  "20261129_浜名湖_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 2,
+    "venue_jp": "浜名湖",
+    "date": "20261129",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-345-3456",
+      "3-245-2456"
     ]
   }
 }
