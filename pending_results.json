@@ -10,28 +10,6 @@
       "6-154-1543"
     ]
   },
-  "20261129_宮島_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 10,
-    "venue_jp": "宮島",
-    "date": "20261129",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
-  "20261129_多摩川_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 9,
-    "venue_jp": "多摩川",
-    "date": "20261129",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-143-1435",
-      "4-123-1235"
-    ]
-  },
   "20261129_浜名湖_9_rate": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 9,
