@@ -12,17 +12,17 @@
       "1-2-3"
     ]
   },
-  "20261129_浜名湖_11_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 11,
-    "venue_jp": "浜名湖",
+  "20261129_多摩川_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tamagawa",
+    "rno": 12,
+    "venue_jp": "多摩川",
     "date": "20261129",
     "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "1-2-6",
-      "1-2-4",
-      "1-6-2",
-      "1-4-2"
+      "1-5-2",
+      "1-5-4",
+      "1-2-5",
+      "1-4-5"
     ]
   }
 }
