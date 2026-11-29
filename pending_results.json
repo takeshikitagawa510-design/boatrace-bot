@@ -1,15 +1,4 @@
 {
-  "20261129_大村_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/omura",
-    "rno": 9,
-    "venue_jp": "大村",
-    "date": "20261129",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "3-145-1452",
-      "4-135-1352"
-    ]
-  },
   "20261129_下関_5_tettan": {
     "clean_url": "https://boatrace-shinsum.com/shimonoseki",
     "rno": 5,
@@ -21,6 +10,17 @@
       "1-2-6",
       "1-4-2",
       "1-6-2"
+    ]
+  },
+  "20261129_若松_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 10,
+    "venue_jp": "若松",
+    "date": "20261129",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-156-1564",
+      "5-126-1264"
     ]
   }
 }
