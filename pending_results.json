@@ -31,5 +31,38 @@
       "2-154-1543",
       "5-124-1243"
     ]
+  },
+  "20261129_常滑_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 4,
+    "venue_jp": "常滑",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "4-165-1653",
+      "6-145-1453"
+    ]
+  },
+  "20261129_浜名湖_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 4,
+    "venue_jp": "浜名湖",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-361-3614",
+      "3-261-2614"
+    ]
+  },
+  "20261129_tokoname_sg_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname_sg",
+    "rno": 4,
+    "venue_jp": "tokoname_sg",
+    "date": "20261129",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "4-165-1653",
+      "6-145-1453"
+    ]
   }
 }
