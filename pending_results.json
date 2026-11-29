@@ -1,1 +1,26 @@
-{}
+{
+  "20261129_大村_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/omura",
+    "rno": 3,
+    "venue_jp": "大村",
+    "date": "20261129",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "4-516-5163",
+      "5-416-4163"
+    ]
+  },
+  "20261129_大村_3_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/omura",
+    "rno": 3,
+    "venue_jp": "大村",
+    "date": "20261129",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-5-4",
+      "1-5-6",
+      "1-4-5",
+      "1-6-5"
+    ]
+  }
+}
