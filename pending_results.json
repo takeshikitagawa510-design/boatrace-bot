@@ -1,15 +1,4 @@
 {
-  "20261130_下関_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 5,
-    "venue_jp": "下関",
-    "date": "20261130",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-146-1465",
-      "4-126-1265"
-    ]
-  },
   "20261130_丸亀_10_rate": {
     "clean_url": "https://boatrace-shinsum.com/marugame",
     "rno": 10,
