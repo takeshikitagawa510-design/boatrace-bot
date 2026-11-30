@@ -9,5 +9,16 @@
       "2-136-1365",
       "3-126-1265"
     ]
+  },
+  "20261130_鳴門_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 8,
+    "venue_jp": "鳴門",
+    "date": "20261130",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "4-156-1562",
+      "5-146-1462"
+    ]
   }
 }
