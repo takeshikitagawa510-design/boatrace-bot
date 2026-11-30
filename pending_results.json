@@ -1,15 +1,15 @@
 {
-  "20261130_鳴門_10_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/naruto",
-    "rno": 10,
-    "venue_jp": "鳴門",
+  "20261130_多摩川_7_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 7,
+    "venue_jp": "多摩川",
     "date": "20261130",
     "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "1-6-2",
-      "1-6-5",
-      "1-2-6",
-      "1-5-6"
+      "1-2-5",
+      "1-2-4",
+      "1-5-2",
+      "1-4-2"
     ]
   }
 }
