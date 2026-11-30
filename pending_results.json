@@ -1,28 +1,4 @@
 {
-  "20261130_下関_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 2,
-    "venue_jp": "下関",
-    "date": "20261130",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "3-142-1426",
-      "4-132-1326"
-    ]
-  },
-  "20261130_下関_2_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 2,
-    "venue_jp": "下関",
-    "date": "20261130",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-3-4",
-      "1-3-2",
-      "1-4-3",
-      "1-2-3"
-    ]
-  },
   "20261130_蒲郡_8_rate": {
     "clean_url": "https://boatrace-shinsum.com/gamagori",
     "rno": 8,
