@@ -1,17 +1,4 @@
 {
-  "20261201_多摩川_12_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 12,
-    "venue_jp": "多摩川",
-    "date": "20261201",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-6",
-      "1-5-4",
-      "1-6-5",
-      "1-4-5"
-    ]
-  },
   "20261201_尼崎_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/amagasaki",
     "rno": 12,
@@ -36,6 +23,17 @@
       "1-6-4",
       "1-2-6",
       "1-4-6"
+    ]
+  },
+  "20261201_若松_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 3,
+    "venue_jp": "若松",
+    "date": "20261201",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "5-164-1642",
+      "6-154-1542"
     ]
   }
 }
