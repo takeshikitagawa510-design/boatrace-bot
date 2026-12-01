@@ -11,5 +11,16 @@
       "1-2-5",
       "1-6-5"
     ]
+  },
+  "20261201_芦屋_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 12,
+    "venue_jp": "芦屋",
+    "date": "20261201",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-145-1453",
+      "4-125-1253"
+    ]
   }
 }
