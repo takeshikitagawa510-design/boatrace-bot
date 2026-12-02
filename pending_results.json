@@ -9,5 +9,16 @@
       "2-346-3461",
       "3-246-2461"
     ]
+  },
+  "20261202_多摩川_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 12,
+    "venue_jp": "多摩川",
+    "date": "20261202",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-162-1624",
+      "6-132-1324"
+    ]
   }
 }
