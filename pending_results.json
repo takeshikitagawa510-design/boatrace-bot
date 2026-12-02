@@ -11,5 +11,29 @@
       "1-5-3",
       "1-2-3"
     ]
+  },
+  "20261202_蒲郡_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 12,
+    "venue_jp": "蒲郡",
+    "date": "20261202",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-6",
+      "1-2-5",
+      "1-6-2",
+      "1-5-2"
+    ]
+  },
+  "20261202_若松_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 12,
+    "venue_jp": "若松",
+    "date": "20261202",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-135-1354",
+      "3-125-1254"
+    ]
   }
 }
