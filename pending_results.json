@@ -38,41 +38,6 @@
       "1-6-4"
     ]
   },
-  "20261203_浜名湖_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 10,
-    "venue_jp": "浜名湖",
-    "date": "20261203",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-164-1645",
-      "6-134-1345"
-    ]
-  },
-  "20261203_多摩川_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 10,
-    "venue_jp": "多摩川",
-    "date": "20261203",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
-  "20261203_多摩川_10_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 10,
-    "venue_jp": "多摩川",
-    "date": "20261203",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-3",
-      "1-2-4",
-      "1-3-2",
-      "1-4-2"
-    ]
-  },
   "20261203_戸田_10_rate": {
     "clean_url": "https://boatrace-shinsum.com/toda",
     "rno": 10,
