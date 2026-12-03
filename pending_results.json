@@ -36,26 +36,15 @@
       "4-132-1325"
     ]
   },
-  "20261203_びわこ_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 1,
-    "venue_jp": "びわこ",
+  "20261203_宮島_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 2,
+    "venue_jp": "宮島",
     "date": "20261203",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "3-461-4615",
-      "4-361-3615"
-    ]
-  },
-  "20261203_浜名湖_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 1,
-    "venue_jp": "浜名湖",
-    "date": "20261203",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "3-146-1462",
-      "4-136-1362"
+      "2-346-3461",
+      "3-246-2461"
     ]
   }
 }
