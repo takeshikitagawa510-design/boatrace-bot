@@ -25,19 +25,6 @@
       "1-4-6"
     ]
   },
-  "20261203_浜名湖_7_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 7,
-    "venue_jp": "浜名湖",
-    "date": "20261203",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-4-2",
-      "1-4-5",
-      "1-2-4",
-      "1-5-4"
-    ]
-  },
   "20261203_唐津_11_rate": {
     "clean_url": "https://boatrace-shinsum.com/karatsu",
     "rno": 11,
@@ -58,6 +45,17 @@
     "recommended_combos": [
       "4-562-5623",
       "5-462-4623"
+    ]
+  },
+  "20261203_戸田_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 7,
+    "venue_jp": "戸田",
+    "date": "20261203",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "4-126-1265",
+      "6-142-1425"
     ]
   }
 }
