@@ -33,5 +33,16 @@
       "2-135-1356",
       "3-125-1256"
     ]
+  },
+  "20261204_常滑_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 10,
+    "venue_jp": "常滑",
+    "date": "20261204",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-165-1654",
+      "6-125-1254"
+    ]
   }
 }
