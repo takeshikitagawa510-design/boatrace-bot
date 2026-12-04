@@ -9,5 +9,16 @@
       "2-145-1456",
       "4-125-1256"
     ]
+  },
+  "20261204_若松_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 12,
+    "venue_jp": "若松",
+    "date": "20261204",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-164-1643",
+      "6-124-1243"
+    ]
   }
 }
