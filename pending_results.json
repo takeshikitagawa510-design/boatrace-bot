@@ -72,5 +72,29 @@
       "1-2-5",
       "1-6-5"
     ]
+  },
+  "20261204_常滑_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 1,
+    "venue_jp": "常滑",
+    "date": "20261204",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "6-125-1254",
+      "対象なし"
+    ]
+  },
+  "20261204_常滑_1_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 1,
+    "venue_jp": "常滑",
+    "date": "20261204",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-2",
+      "1-6-5",
+      "1-2-6",
+      "1-5-6"
+    ]
   }
 }
