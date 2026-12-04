@@ -38,15 +38,15 @@
       "1-5-2"
     ]
   },
-  "20261204_戸田_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/toda",
-    "rno": 5,
-    "venue_jp": "戸田",
+  "20261204_宮島_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 7,
+    "venue_jp": "宮島",
     "date": "20261204",
-    "alert_type": "🌟 超抜シグナル到来！",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "3-146-1465",
-      "4-136-1365"
+      "3-461-4615",
+      "4-361-3615"
     ]
   }
 }
