@@ -48,5 +48,18 @@
       "1-2-3",
       "1-6-3"
     ]
+  },
+  "20261204_びわこ_7_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 7,
+    "venue_jp": "びわこ",
+    "date": "20261204",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-6",
+      "1-2-4",
+      "1-6-2",
+      "1-4-2"
+    ]
   }
 }
