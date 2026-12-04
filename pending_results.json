@@ -59,5 +59,27 @@
       "2-135-1354",
       "3-125-1254"
     ]
+  },
+  "20261204_びわこ_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 3,
+    "venue_jp": "びわこ",
+    "date": "20261204",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-465-4651",
+      "4-365-3651"
+    ]
+  },
+  "20261204_芦屋_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 7,
+    "venue_jp": "芦屋",
+    "date": "20261204",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-346-3461",
+      "3-246-2461"
+    ]
   }
 }
