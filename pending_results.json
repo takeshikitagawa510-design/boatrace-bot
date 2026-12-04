@@ -92,5 +92,16 @@
       "3-162-1624",
       "6-132-1324"
     ]
+  },
+  "20261205_唐津_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/karatsu",
+    "rno": 2,
+    "venue_jp": "唐津",
+    "date": "20261205",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-145-1452",
+      "4-135-1352"
+    ]
   }
 }
