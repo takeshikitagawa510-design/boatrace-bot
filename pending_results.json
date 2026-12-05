@@ -37,5 +37,16 @@
       "1-4-5",
       "1-2-5"
     ]
+  },
+  "20261205_大村_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/omura",
+    "rno": 1,
+    "venue_jp": "大村",
+    "date": "20261205",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-314-3146",
+      "3-214-2146"
+    ]
   }
 }
