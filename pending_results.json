@@ -71,17 +71,6 @@
       "6-132-1324"
     ]
   },
-  "20261205_福岡_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 4,
-    "venue_jp": "福岡",
-    "date": "20261205",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-153-1536",
-      "5-123-1236"
-    ]
-  },
   "20261205_常滑_5_tettan": {
     "clean_url": "https://boatrace-shinsum.com/tokoname",
     "rno": 5,
@@ -101,6 +90,17 @@
     "venue_jp": "びわこ",
     "date": "20261205",
     "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
+    ]
+  },
+  "20261205_芦屋_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 9,
+    "venue_jp": "芦屋",
+    "date": "20261205",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
       "2-134-1346",
       "3-124-1246"
