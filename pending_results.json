@@ -103,5 +103,16 @@
       "2-135-1356",
       "3-125-1256"
     ]
+  },
+  "20261205_芦屋_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 3,
+    "venue_jp": "芦屋",
+    "date": "20261205",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-136-1365",
+      "3-126-1265"
+    ]
   }
 }
