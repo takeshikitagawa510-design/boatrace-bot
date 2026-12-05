@@ -82,17 +82,6 @@
       "6-132-1324"
     ]
   },
-  "20261205_唐津_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/karatsu",
-    "rno": 8,
-    "venue_jp": "唐津",
-    "date": "20261205",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-152-1524",
-      "5-132-1324"
-    ]
-  },
   "20261205_宮島_5_rate": {
     "clean_url": "https://boatrace-shinsum.com/miyajima",
     "rno": 5,
@@ -102,6 +91,17 @@
     "recommended_combos": [
       "2-356-3564",
       "3-256-2564"
+    ]
+  },
+  "20261205_福岡_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/fukuoka",
+    "rno": 4,
+    "venue_jp": "福岡",
+    "date": "20261205",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-153-1536",
+      "5-123-1236"
     ]
   }
 }
