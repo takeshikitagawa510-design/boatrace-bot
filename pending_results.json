@@ -93,15 +93,15 @@
       "6-132-1324"
     ]
   },
-  "20261205_宮島_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
+  "20261205_びわこ_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
     "rno": 2,
-    "venue_jp": "宮島",
+    "venue_jp": "びわこ",
     "date": "20261205",
-    "alert_type": "🌟 超抜シグナル到来！",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-314-3145",
-      "3-214-2145"
+      "3-156-1562",
+      "5-136-1362"
     ]
   }
 }
