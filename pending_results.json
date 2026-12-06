@@ -67,17 +67,6 @@
       "5-126-1264"
     ]
   },
-  "20261206_三国_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 7,
-    "venue_jp": "三国",
-    "date": "20261206",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-354-3541",
-      "3-254-2541"
-    ]
-  },
   "20261206_常滑_4_rate": {
     "clean_url": "https://boatrace-shinsum.com/tokoname",
     "rno": 4,
@@ -98,6 +87,17 @@
     "recommended_combos": [
       "2-134-1345",
       "3-124-1245"
+    ]
+  },
+  "20261206_びわこ_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 4,
+    "venue_jp": "びわこ",
+    "date": "20261206",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-415-4156",
+      "4-315-3156"
     ]
   }
 }
