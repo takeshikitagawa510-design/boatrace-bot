@@ -67,28 +67,6 @@
       "5-126-1264"
     ]
   },
-  "20261206_福岡_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 3,
-    "venue_jp": "福岡",
-    "date": "20261206",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
-  "20261206_びわこ_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 4,
-    "venue_jp": "びわこ",
-    "date": "20261206",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-415-4156",
-      "4-315-3156"
-    ]
-  },
   "20261206_宮島_5_rate": {
     "clean_url": "https://boatrace-shinsum.com/miyajima",
     "rno": 5,
