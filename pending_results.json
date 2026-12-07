@@ -42,5 +42,44 @@
       "3-612-6124",
       "6-312-3124"
     ]
+  },
+  "20261207_宮島_5_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 5,
+    "venue_jp": "宮島",
+    "date": "20261207",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-5",
+      "1-4-6",
+      "1-5-4",
+      "1-6-4"
+    ]
+  },
+  "20261207_三国_8_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 8,
+    "venue_jp": "三国",
+    "date": "20261207",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-5",
+      "1-2-6",
+      "1-5-2",
+      "1-6-2"
+    ]
+  },
+  "20261207_びわこ_4_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 4,
+    "venue_jp": "びわこ",
+    "date": "20261207",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-6",
+      "1-4-2",
+      "1-6-4",
+      "1-2-4"
+    ]
   }
 }
