@@ -1,1 +1,68 @@
-{}
+{
+  "20261208_びわこ_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 8,
+    "venue_jp": "びわこ",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
+    ]
+  },
+  "20261208_びわこ_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 3,
+    "venue_jp": "びわこ",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-164-1642",
+      "6-134-1342"
+    ]
+  },
+  "20261208_びわこ_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 10,
+    "venue_jp": "びわこ",
+    "date": "20261208",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-134-1345",
+      "3-124-1245"
+    ]
+  },
+  "20261208_びわこ_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 2,
+    "venue_jp": "びわこ",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-154-1543",
+      "5-124-1243"
+    ]
+  },
+  "20261208_びわこ_11_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 11,
+    "venue_jp": "びわこ",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-146-1463",
+      "4-126-1263"
+    ]
+  },
+  "20261208_びわこ_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 1,
+    "venue_jp": "びわこ",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-136-1364",
+      "3-126-1264"
+    ]
+  }
+}
