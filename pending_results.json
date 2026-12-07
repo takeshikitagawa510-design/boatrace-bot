@@ -32,26 +32,15 @@
       "5-142-1426"
     ]
   },
-  "20261207_三国_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 7,
-    "venue_jp": "三国",
-    "date": "20261207",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "5-621-6214",
-      "6-521-5214"
-    ]
-  },
-  "20261207_宮島_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
+  "20261207_常滑_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
     "rno": 4,
-    "venue_jp": "宮島",
+    "venue_jp": "常滑",
     "date": "20261207",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-456-4561",
-      "4-256-2561"
+      "3-612-6124",
+      "6-312-3124"
     ]
   }
 }
