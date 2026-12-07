@@ -64,5 +64,18 @@
       "2-136-1364",
       "3-126-1264"
     ]
+  },
+  "20261208_鳴門_1_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 1,
+    "venue_jp": "鳴門",
+    "date": "20261208",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-6",
+      "1-4-5",
+      "1-6-4",
+      "1-5-4"
+    ]
   }
 }
