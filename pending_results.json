@@ -10,17 +10,6 @@
       "3-124-1245"
     ]
   },
-  "20261207_びわこ_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 4,
-    "venue_jp": "びわこ",
-    "date": "20261207",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-415-4156",
-      "4-315-3156"
-    ]
-  },
   "20261207_びわこ_5_rate": {
     "clean_url": "https://boatrace-shinsum.com/biwako",
     "rno": 5,
@@ -56,19 +45,6 @@
       "1-2-6",
       "1-5-2",
       "1-6-2"
-    ]
-  },
-  "20261207_びわこ_4_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 4,
-    "venue_jp": "びわこ",
-    "date": "20261207",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-4-6",
-      "1-4-2",
-      "1-6-4",
-      "1-2-4"
     ]
   }
 }
