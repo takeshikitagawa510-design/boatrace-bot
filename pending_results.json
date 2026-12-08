@@ -75,5 +75,18 @@
       "3-162-1624",
       "6-132-1324"
     ]
+  },
+  "20261208_尼崎_5_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 5,
+    "venue_jp": "尼崎",
+    "date": "20261208",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-2",
+      "1-6-5",
+      "1-2-6",
+      "1-5-6"
+    ]
   }
 }
