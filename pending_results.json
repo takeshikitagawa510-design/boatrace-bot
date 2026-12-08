@@ -65,15 +65,15 @@
       "3-126-1264"
     ]
   },
-  "20261208_三国_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 4,
-    "venue_jp": "三国",
+  "20261208_鳴門_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 5,
+    "venue_jp": "鳴門",
     "date": "20261208",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-136-1364",
-      "3-126-1264"
+      "5-163-1632",
+      "6-153-1532"
     ]
   }
 }
