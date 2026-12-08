@@ -75,5 +75,16 @@
       "5-163-1632",
       "6-153-1532"
     ]
+  },
+  "20261208_三国_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 5,
+    "venue_jp": "三国",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "4-165-1653",
+      "6-145-1453"
+    ]
   }
 }
