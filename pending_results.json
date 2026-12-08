@@ -64,5 +64,18 @@
       "2-136-1364",
       "3-126-1264"
     ]
+  },
+  "20261208_下関_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
+    "rno": 10,
+    "venue_jp": "下関",
+    "date": "20261208",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-5-2",
+      "1-5-6",
+      "1-2-5",
+      "1-6-5"
+    ]
   }
 }
