@@ -76,17 +76,6 @@
       "6-134-1342"
     ]
   },
-  "20261208_尼崎_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 3,
-    "venue_jp": "尼崎",
-    "date": "20261208",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
   "20261208_常滑_4_rate": {
     "clean_url": "https://boatrace-shinsum.com/tokoname",
     "rno": 4,
@@ -96,6 +85,17 @@
     "recommended_combos": [
       "2-164-1643",
       "6-124-1243"
+    ]
+  },
+  "20261208_鳴門_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 8,
+    "venue_jp": "鳴門",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-425-4251",
+      "4-325-3251"
     ]
   }
 }
