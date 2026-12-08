@@ -75,5 +75,27 @@
       "2-135-1354",
       "3-125-1254"
     ]
+  },
+  "20261208_三国_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 7,
+    "venue_jp": "三国",
+    "date": "20261208",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-164-1642",
+      "6-134-1342"
+    ]
+  },
+  "20261208_尼崎_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 3,
+    "venue_jp": "尼崎",
+    "date": "20261208",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
+    ]
   }
 }
