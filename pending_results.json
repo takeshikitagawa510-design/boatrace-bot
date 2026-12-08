@@ -75,5 +75,18 @@
       "3-145-1452",
       "4-135-1352"
     ]
+  },
+  "20261208_丸亀_11_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/marugame",
+    "rno": 11,
+    "venue_jp": "丸亀",
+    "date": "20261208",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-5",
+      "1-4-6",
+      "1-5-4",
+      "1-6-4"
+    ]
   }
 }
