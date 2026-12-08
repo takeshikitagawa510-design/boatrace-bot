@@ -77,5 +77,16 @@
       "1-5-2",
       "1-4-2"
     ]
+  },
+  "20261208_尼崎_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 10,
+    "venue_jp": "尼崎",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-156-1564",
+      "5-136-1364"
+    ]
   }
 }
