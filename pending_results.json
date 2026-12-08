@@ -88,5 +88,27 @@
       "2-361-3615",
       "3-261-2615"
     ]
+  },
+  "20261208_tokuyama_sg_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama_sg",
+    "rno": 5,
+    "venue_jp": "tokuyama_sg",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-345-3456",
+      "3-245-2456"
+    ]
+  },
+  "20261208_徳山_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 5,
+    "venue_jp": "徳山",
+    "date": "20261208",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-345-3456",
+      "3-245-2456"
+    ]
   }
 }
