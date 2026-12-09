@@ -218,17 +218,6 @@
       "6-134-1342"
     ]
   },
-  "20261209_多摩川_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 4,
-    "venue_jp": "多摩川",
-    "date": "20261209",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "3-564-5641",
-      "5-364-3641"
-    ]
-  },
   "20261209_戸田_4_rate": {
     "clean_url": "https://boatrace-shinsum.com/toda",
     "rno": 4,
@@ -238,6 +227,17 @@
     "recommended_combos": [
       "2-345-3456",
       "3-245-2456"
+    ]
+  },
+  "20261209_鳴門_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 9,
+    "venue_jp": "鳴門",
+    "date": "20261209",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-563-5631",
+      "5-263-2631"
     ]
   }
 }
