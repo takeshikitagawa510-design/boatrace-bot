@@ -241,5 +241,16 @@
       "3-164-1642",
       "6-134-1342"
     ]
+  },
+  "20261209_鳴門_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 3,
+    "venue_jp": "鳴門",
+    "date": "20261209",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-136-1364",
+      "3-126-1264"
+    ]
   }
 }
