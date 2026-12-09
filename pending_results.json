@@ -181,30 +181,6 @@
       "6-134-1342"
     ]
   },
-  "20261209_多摩川_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 9,
-    "venue_jp": "多摩川",
-    "date": "20261209",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-156-1564",
-      "5-126-1264"
-    ]
-  },
-  "20261209_多摩川_9_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 9,
-    "venue_jp": "多摩川",
-    "date": "20261209",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-6-2",
-      "1-6-5",
-      "1-2-6",
-      "1-5-6"
-    ]
-  },
   "20261209_福岡_8_tettan": {
     "clean_url": "https://boatrace-shinsum.com/fukuoka",
     "rno": 8,
