@@ -168,15 +168,15 @@
       "6-134-1342"
     ]
   },
-  "20261209_戸田_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/toda",
-    "rno": 10,
-    "venue_jp": "戸田",
+  "20261209_常滑_11_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 11,
+    "venue_jp": "常滑",
     "date": "20261209",
     "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
+      "5-136-1364",
+      "6-153-1534"
     ]
   }
 }
