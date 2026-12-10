@@ -144,30 +144,6 @@
       "1-5-3"
     ]
   },
-  "20261210_児島_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kojima",
-    "rno": 11,
-    "venue_jp": "児島",
-    "date": "20261210",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-165-1652",
-      "6-145-1452"
-    ]
-  },
-  "20261210_多摩川_12_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 12,
-    "venue_jp": "多摩川",
-    "date": "20261210",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-2",
-      "1-5-4",
-      "1-2-5",
-      "1-4-5"
-    ]
-  },
   "20261210_蒲郡_2_rate": {
     "clean_url": "https://boatrace-shinsum.com/gamagori",
     "rno": 2,
