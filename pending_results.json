@@ -168,39 +168,17 @@
       "1-5-3"
     ]
   },
-  "20261210_三国_12_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 12,
-    "venue_jp": "三国",
-    "date": "20261210",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-156-1562",
-      "5-146-1462"
-    ]
-  },
-  "20261210_三国_12_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 12,
-    "venue_jp": "三国",
+  "20261210_多摩川_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 10,
+    "venue_jp": "多摩川",
     "date": "20261210",
     "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "1-4-5",
-      "1-4-6",
-      "1-5-4",
-      "1-6-4"
-    ]
-  },
-  "20261210_戸田_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/toda",
-    "rno": 9,
-    "venue_jp": "戸田",
-    "date": "20261210",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-143-1435",
-      "4-123-1235"
+      "1-2-6",
+      "1-2-5",
+      "1-6-2",
+      "1-5-2"
     ]
   }
 }
