@@ -1,70 +1,4 @@
 {
-  "20261209_びわこ_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 8,
-    "venue_jp": "びわこ",
-    "date": "20261209",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
-  "20261209_びわこ_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 1,
-    "venue_jp": "びわこ",
-    "date": "20261209",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-136-1364",
-      "3-126-1264"
-    ]
-  },
-  "20261209_びわこ_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 2,
-    "venue_jp": "びわこ",
-    "date": "20261209",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-154-1543",
-      "5-124-1243"
-    ]
-  },
-  "20261209_びわこ_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 11,
-    "venue_jp": "びわこ",
-    "date": "20261209",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-146-1463",
-      "4-126-1263"
-    ]
-  },
-  "20261209_びわこ_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 10,
-    "venue_jp": "びわこ",
-    "date": "20261209",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
-  "20261209_びわこ_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 3,
-    "venue_jp": "びわこ",
-    "date": "20261209",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-164-1642",
-      "6-134-1342"
-    ]
-  },
   "20261210_びわこ_1_rate": {
     "clean_url": "https://boatrace-shinsum.com/biwako",
     "rno": 1,
@@ -129,6 +63,78 @@
     "recommended_combos": [
       "3-164-1642",
       "6-134-1342"
+    ]
+  },
+  "20261211_尼崎_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 12,
+    "venue_jp": "尼崎",
+    "date": "20261211",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-6",
+      "1-2-4",
+      "1-6-2",
+      "1-4-2"
+    ]
+  },
+  "20261211_尼崎_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 10,
+    "venue_jp": "尼崎",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-163-1635",
+      "6-123-1235"
+    ]
+  },
+  "20261211_尼崎_5_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 5,
+    "venue_jp": "尼崎",
+    "date": "20261211",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-4",
+      "1-3-2",
+      "1-4-3",
+      "1-2-3"
+    ]
+  },
+  "20261211_尼崎_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 8,
+    "venue_jp": "尼崎",
+    "date": "20261211",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-163-1635",
+      "6-123-1235"
+    ]
+  },
+  "20261211_尼崎_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 1,
+    "venue_jp": "尼崎",
+    "date": "20261211",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-135-1354",
+      "3-125-1254"
+    ]
+  },
+  "20261211_尼崎_11_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 11,
+    "venue_jp": "尼崎",
+    "date": "20261211",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-6",
+      "1-3-5",
+      "1-6-3",
+      "1-5-3"
     ]
   }
 }
