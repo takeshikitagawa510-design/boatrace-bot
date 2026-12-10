@@ -131,17 +131,6 @@
       "6-134-1342"
     ]
   },
-  "20261210_尼崎_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 7,
-    "venue_jp": "尼崎",
-    "date": "20261210",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-356-3561",
-      "3-256-2561"
-    ]
-  },
   "20261210_尼崎_10_rate": {
     "clean_url": "https://boatrace-shinsum.com/amagasaki",
     "rno": 10,
@@ -192,19 +181,6 @@
       "1-5-3"
     ]
   },
-  "20261210_尼崎_7_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 7,
-    "venue_jp": "尼崎",
-    "date": "20261210",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-5",
-      "1-2-6",
-      "1-5-2",
-      "1-6-2"
-    ]
-  },
   "20261210_児島_7_tettan": {
     "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 7,
@@ -240,6 +216,17 @@
     "recommended_combos": [
       "2-146-1463",
       "4-126-1263"
+    ]
+  },
+  "20261210_多摩川_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 8,
+    "venue_jp": "多摩川",
+    "date": "20261210",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
     ]
   }
 }
