@@ -218,28 +218,6 @@
       "1-4-2"
     ]
   },
-  "20261210_三国_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 8,
-    "venue_jp": "三国",
-    "date": "20261210",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-143-1435",
-      "4-123-1235"
-    ]
-  },
-  "20261210_児島_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kojima",
-    "rno": 4,
-    "venue_jp": "児島",
-    "date": "20261210",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-145-1456",
-      "4-125-1256"
-    ]
-  },
   "20261210_唐津_9_rate": {
     "clean_url": "https://boatrace-shinsum.com/karatsu",
     "rno": 9,
