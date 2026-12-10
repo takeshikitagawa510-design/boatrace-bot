@@ -231,32 +231,6 @@
       "1-4-5"
     ]
   },
-  "20261210_芦屋_5_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/ashiya",
-    "rno": 5,
-    "venue_jp": "芦屋",
-    "date": "20261210",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-6-5",
-      "1-6-2",
-      "1-5-6",
-      "1-2-6"
-    ]
-  },
-  "20261210_多摩川_1_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 1,
-    "venue_jp": "多摩川",
-    "date": "20261210",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-6",
-      "1-2-5",
-      "1-6-2",
-      "1-5-2"
-    ]
-  },
   "20261210_尼崎_1_rate": {
     "clean_url": "https://boatrace-shinsum.com/amagasaki",
     "rno": 1,
