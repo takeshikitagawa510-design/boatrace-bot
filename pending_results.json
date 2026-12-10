@@ -218,17 +218,6 @@
       "1-4-2"
     ]
   },
-  "20261210_宮島_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 3,
-    "venue_jp": "宮島",
-    "date": "20261210",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-645-6453",
-      "6-245-2453"
-    ]
-  },
   "20261210_芦屋_7_rate": {
     "clean_url": "https://boatrace-shinsum.com/ashiya",
     "rno": 7,
@@ -238,6 +227,17 @@
     "recommended_combos": [
       "2-153-1536",
       "5-123-1236"
+    ]
+  },
+  "20261210_三国_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 7,
+    "venue_jp": "三国",
+    "date": "20261210",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-164-1645",
+      "6-124-1245"
     ]
   }
 }
