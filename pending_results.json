@@ -167,5 +167,16 @@
       "1-2-3",
       "1-5-3"
     ]
+  },
+  "20261210_児島_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 10,
+    "venue_jp": "児島",
+    "date": "20261210",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "5-612-6124",
+      "6-512-5124"
+    ]
   }
 }
