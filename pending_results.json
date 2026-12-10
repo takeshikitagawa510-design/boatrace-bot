@@ -130,5 +130,18 @@
       "3-164-1642",
       "6-134-1342"
     ]
+  },
+  "20261210_蒲郡_9_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 9,
+    "venue_jp": "蒲郡",
+    "date": "20261210",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-4",
+      "1-2-6",
+      "1-4-2",
+      "1-6-2"
+    ]
   }
 }
