@@ -147,5 +147,29 @@
       "2-134-1346",
       "3-124-1246"
     ]
+  },
+  "20261211_三国_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 10,
+    "venue_jp": "三国",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-153-1536",
+      "5-123-1236"
+    ]
+  },
+  "20261211_三国_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 10,
+    "venue_jp": "三国",
+    "date": "20261211",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-5",
+      "1-2-3",
+      "1-5-2",
+      "1-3-2"
+    ]
   }
 }
