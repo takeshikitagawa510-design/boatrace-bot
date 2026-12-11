@@ -136,5 +136,38 @@
       "5-162-1624",
       "6-152-1524"
     ]
+  },
+  "20261211_びわこ_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 4,
+    "venue_jp": "びわこ",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-451-4512",
+      "4-351-3512"
+    ]
+  },
+  "20261211_戸田_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 3,
+    "venue_jp": "戸田",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "5-162-1623",
+      "6-152-1523"
+    ]
+  },
+  "20261211_児島_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 3,
+    "venue_jp": "児島",
+    "date": "20261211",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-412-4126",
+      "4-312-3126"
+    ]
   }
 }
