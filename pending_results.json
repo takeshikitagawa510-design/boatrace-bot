@@ -77,5 +77,27 @@
       "1-2-3",
       "1-5-3"
     ]
+  },
+  "20261211_蒲郡_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 12,
+    "venue_jp": "蒲郡",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
+    ]
+  },
+  "20261211_gamagori_sg_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori_sg",
+    "rno": 12,
+    "venue_jp": "gamagori_sg",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
+    ]
   }
 }
