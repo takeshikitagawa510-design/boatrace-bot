@@ -136,5 +136,16 @@
       "3-412-4126",
       "4-312-3126"
     ]
+  },
+  "20261211_芦屋_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 7,
+    "venue_jp": "芦屋",
+    "date": "20261211",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "5-162-1624",
+      "6-152-1524"
+    ]
   }
 }
