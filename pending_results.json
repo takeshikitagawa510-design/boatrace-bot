@@ -12,30 +12,6 @@
       "1-5-3"
     ]
   },
-  "20261212_宮島_12_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 12,
-    "venue_jp": "宮島",
-    "date": "20261212",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-361-3614",
-      "3-261-2614"
-    ]
-  },
-  "20261212_宮島_12_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 12,
-    "venue_jp": "宮島",
-    "date": "20261212",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-6",
-      "1-2-3",
-      "1-6-2",
-      "1-3-2"
-    ]
-  },
   "20261212_児島_11_tettan": {
     "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 11,
@@ -47,6 +23,19 @@
       "1-6-2",
       "1-5-6",
       "1-2-6"
+    ]
+  },
+  "20261212_下関_2_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
+    "rno": 2,
+    "venue_jp": "下関",
+    "date": "20261212",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-4",
+      "1-2-3",
+      "1-4-2",
+      "1-3-2"
     ]
   }
 }
