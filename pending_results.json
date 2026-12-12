@@ -1,17 +1,4 @@
 {
-  "20261212_尼崎_10_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 10,
-    "venue_jp": "尼崎",
-    "date": "20261212",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-4-2",
-      "1-4-6",
-      "1-2-4",
-      "1-6-4"
-    ]
-  },
   "20261212_尼崎_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/amagasaki",
     "rno": 12,
@@ -25,15 +12,15 @@
       "1-5-3"
     ]
   },
-  "20261212_宮島_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 11,
-    "venue_jp": "宮島",
+  "20261212_若松_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 1,
+    "venue_jp": "若松",
     "date": "20261212",
-    "alert_type": "🌟 超抜シグナル到来！",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-316-3164",
-      "3-216-2164"
+      "3-145-1452",
+      "4-135-1352"
     ]
   }
 }
