@@ -83,5 +83,18 @@
       "3-412-4125",
       "4-312-3125"
     ]
+  },
+  "20261212_徳山_2_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 2,
+    "venue_jp": "徳山",
+    "date": "20261212",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-5",
+      "1-3-4",
+      "1-5-3",
+      "1-4-3"
+    ]
   }
 }
