@@ -59,5 +59,16 @@
       "2-136-1364",
       "3-126-1264"
     ]
+  },
+  "20261213_児島_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 9,
+    "venue_jp": "児島",
+    "date": "20261213",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-135-1356",
+      "3-125-1256"
+    ]
   }
 }
