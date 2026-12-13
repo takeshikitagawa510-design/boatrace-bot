@@ -97,15 +97,15 @@
       "1-4-2"
     ]
   },
-  "20261213_浜名湖_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 2,
-    "venue_jp": "浜名湖",
+  "20261213_芦屋_6_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 6,
+    "venue_jp": "芦屋",
     "date": "20261213",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-463-4631",
-      "4-263-2631"
+      "2-413-4136",
+      "4-213-2136"
     ]
   }
 }
