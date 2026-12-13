@@ -1,28 +1,4 @@
 {
-  "20261213_下関_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 10,
-    "venue_jp": "下関",
-    "date": "20261213",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-146-1465",
-      "4-126-1265"
-    ]
-  },
-  "20261213_下関_10_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 10,
-    "venue_jp": "下関",
-    "date": "20261213",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-4",
-      "1-2-5",
-      "1-4-2",
-      "1-5-2"
-    ]
-  },
   "20261213_丸亀_10_rate": {
     "clean_url": "https://boatrace-shinsum.com/marugame",
     "rno": 10,
@@ -32,6 +8,17 @@
     "recommended_combos": [
       "2-135-1354",
       "3-125-1254"
+    ]
+  },
+  "20261213_若松_11_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 11,
+    "venue_jp": "若松",
+    "date": "20261213",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-146-1463",
+      "4-126-1263"
     ]
   }
 }
