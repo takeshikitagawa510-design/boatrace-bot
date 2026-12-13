@@ -1,13 +1,13 @@
 {
-  "20261213_丸亀_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/marugame",
-    "rno": 7,
-    "venue_jp": "丸亀",
+  "20261213_若松_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 8,
+    "venue_jp": "若松",
     "date": "20261213",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-561-5614",
-      "5-261-2614"
+      "2-146-1463",
+      "4-126-1263"
     ]
   }
 }
