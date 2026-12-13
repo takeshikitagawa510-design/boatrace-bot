@@ -22,5 +22,16 @@
       "4-156-1562",
       "5-146-1462"
     ]
+  },
+  "20261213_丸亀_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/marugame",
+    "rno": 1,
+    "venue_jp": "丸亀",
+    "date": "20261213",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "4-165-1652",
+      "6-145-1452"
+    ]
   }
 }
