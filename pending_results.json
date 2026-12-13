@@ -1,15 +1,4 @@
 {
-  "20261213_若松_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
-    "rno": 10,
-    "venue_jp": "若松",
-    "date": "20261213",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
   "20261213_下関_10_rate": {
     "clean_url": "https://boatrace-shinsum.com/shimonoseki",
     "rno": 10,
