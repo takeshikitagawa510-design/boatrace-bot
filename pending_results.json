@@ -53,5 +53,18 @@
       "3-461-4612",
       "4-361-3612"
     ]
+  },
+  "20261214_若松_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 10,
+    "venue_jp": "若松",
+    "date": "20261214",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-2",
+      "1-6-4",
+      "1-2-6",
+      "1-4-6"
+    ]
   }
 }
