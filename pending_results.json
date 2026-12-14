@@ -54,15 +54,15 @@
       "3-245-2451"
     ]
   },
-  "20261214_びわこ_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
+  "20261214_児島_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 2,
-    "venue_jp": "びわこ",
+    "venue_jp": "児島",
     "date": "20261214",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-164-1643",
-      "6-124-1243"
+      "2-135-1356",
+      "3-125-1256"
     ]
   }
 }
