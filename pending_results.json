@@ -88,5 +88,18 @@
       "2-316-3165",
       "3-216-2165"
     ]
+  },
+  "20261214_福岡_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/fukuoka",
+    "rno": 10,
+    "venue_jp": "福岡",
+    "date": "20261214",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-6",
+      "1-2-5",
+      "1-6-2",
+      "1-5-2"
+    ]
   }
 }
