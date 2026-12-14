@@ -43,15 +43,17 @@
       "4-125-1253"
     ]
   },
-  "20261214_丸亀_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/marugame",
-    "rno": 3,
-    "venue_jp": "丸亀",
+  "20261214_若松_4_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 4,
+    "venue_jp": "若松",
     "date": "20261214",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "2-136-1365",
-      "3-126-1265"
+      "1-2-6",
+      "1-2-5",
+      "1-6-2",
+      "1-5-2"
     ]
   }
 }
