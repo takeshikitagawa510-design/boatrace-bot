@@ -42,5 +42,16 @@
       "2-145-1453",
       "4-125-1253"
     ]
+  },
+  "20261214_丸亀_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/marugame",
+    "rno": 9,
+    "venue_jp": "丸亀",
+    "date": "20261214",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-461-4612",
+      "4-361-3612"
+    ]
   }
 }
