@@ -53,5 +53,16 @@
       "4-156-1562",
       "5-146-1462"
     ]
+  },
+  "20261214_びわこ_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 5,
+    "venue_jp": "びわこ",
+    "date": "20261214",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-156-1563",
+      "5-126-1263"
+    ]
   }
 }
