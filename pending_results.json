@@ -87,19 +87,6 @@
       "5-132-1326"
     ]
   },
-  "20261215_児島_10_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/kojima",
-    "rno": 10,
-    "venue_jp": "児島",
-    "date": "20261215",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-3-2",
-      "1-3-6",
-      "1-2-3",
-      "1-6-3"
-    ]
-  },
   "20261215_浜名湖_11_tettan": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 11,
@@ -111,6 +98,19 @@
       "1-2-5",
       "1-3-2",
       "1-5-2"
+    ]
+  },
+  "20261215_常滑_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 12,
+    "venue_jp": "常滑",
+    "date": "20261215",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-2",
+      "1-3-4",
+      "1-2-3",
+      "1-4-3"
     ]
   }
 }
