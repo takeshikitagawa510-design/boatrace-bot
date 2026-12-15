@@ -87,17 +87,6 @@
       "5-132-1326"
     ]
   },
-  "20261215_福岡_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 3,
-    "venue_jp": "福岡",
-    "date": "20261215",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-135-1356",
-      "3-125-1256"
-    ]
-  },
   "20261215_唐津_8_rate": {
     "clean_url": "https://boatrace-shinsum.com/karatsu",
     "rno": 8,
@@ -107,6 +96,17 @@
     "recommended_combos": [
       "3-145-1452",
       "4-135-1352"
+    ]
+  },
+  "20261215_浜名湖_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 4,
+    "venue_jp": "浜名湖",
+    "date": "20261215",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
     ]
   }
 }
