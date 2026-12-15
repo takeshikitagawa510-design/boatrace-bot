@@ -97,5 +97,18 @@
       "2-451-4513",
       "4-251-2513"
     ]
+  },
+  "20261215_児島_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 10,
+    "venue_jp": "児島",
+    "date": "20261215",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-2",
+      "1-3-6",
+      "1-2-3",
+      "1-6-3"
+    ]
   }
 }
