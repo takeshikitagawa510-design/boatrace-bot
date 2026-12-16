@@ -66,5 +66,16 @@
       "1-6-4",
       "1-5-4"
     ]
+  },
+  "20261216_びわこ_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 10,
+    "venue_jp": "びわこ",
+    "date": "20261216",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-136-1364",
+      "3-126-1264"
+    ]
   }
 }
