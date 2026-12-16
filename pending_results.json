@@ -56,17 +56,6 @@
       "1-2-3"
     ]
   },
-  "20261216_多摩川_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 9,
-    "venue_jp": "多摩川",
-    "date": "20261216",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "3-142-1426",
-      "4-132-1326"
-    ]
-  },
   "20261216_三国_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/mikuni",
     "rno": 12,
@@ -113,6 +102,17 @@
     "recommended_combos": [
       "2-135-1354",
       "3-125-1254"
+    ]
+  },
+  "20261216_びわこ_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 9,
+    "venue_jp": "びわこ",
+    "date": "20261216",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-164-1643",
+      "6-124-1243"
     ]
   }
 }
