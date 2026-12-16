@@ -43,28 +43,6 @@
       "5-132-1326"
     ]
   },
-  "20261216_びわこ_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 4,
-    "venue_jp": "びわこ",
-    "date": "20261216",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
-  "20261216_福岡_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 4,
-    "venue_jp": "福岡",
-    "date": "20261216",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-153-1534",
-      "5-123-1234"
-    ]
-  },
   "20261216_多摩川_5_rate": {
     "clean_url": "https://boatrace-shinsum.com/tamagawa",
     "rno": 5,
