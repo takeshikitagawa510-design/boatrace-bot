@@ -53,5 +53,27 @@
       "2-145-1456",
       "4-125-1256"
     ]
+  },
+  "20261216_びわこ_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 4,
+    "venue_jp": "びわこ",
+    "date": "20261216",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1345",
+      "3-124-1245"
+    ]
+  },
+  "20261216_宮島_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 5,
+    "venue_jp": "宮島",
+    "date": "20261216",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-341-3416",
+      "3-241-2416"
+    ]
   }
 }
