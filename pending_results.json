@@ -53,5 +53,16 @@
       "3-452-4521",
       "4-352-3521"
     ]
+  },
+  "20261216_丸亀_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/marugame",
+    "rno": 4,
+    "venue_jp": "丸亀",
+    "date": "20261216",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-164-1645",
+      "6-134-1345"
+    ]
   }
 }
