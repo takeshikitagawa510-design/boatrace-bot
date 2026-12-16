@@ -43,19 +43,6 @@
       "5-132-1326"
     ]
   },
-  "20261216_三国_4_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 4,
-    "venue_jp": "三国",
-    "date": "20261216",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-6",
-      "1-5-4",
-      "1-6-5",
-      "1-4-5"
-    ]
-  },
   "20261216_宮島_1_tettan": {
     "clean_url": "https://boatrace-shinsum.com/miyajima",
     "rno": 1,
@@ -78,6 +65,17 @@
     "recommended_combos": [
       "2-143-1436",
       "4-123-1236"
+    ]
+  },
+  "20261216_鳴門_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 5,
+    "venue_jp": "鳴門",
+    "date": "20261216",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-146-1462",
+      "4-136-1362"
     ]
   }
 }
