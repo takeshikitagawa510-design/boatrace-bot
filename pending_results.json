@@ -9,5 +9,18 @@
       "2-136-1365",
       "3-126-1265"
     ]
+  },
+  "20261217_大村_8_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/omura",
+    "rno": 8,
+    "venue_jp": "大村",
+    "date": "20261217",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-5",
+      "1-4-6",
+      "1-5-4",
+      "1-6-4"
+    ]
   }
 }
