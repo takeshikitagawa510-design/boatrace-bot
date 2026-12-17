@@ -57,5 +57,16 @@
       "1-6-4",
       "1-5-4"
     ]
+  },
+  "20261217_徳山_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 5,
+    "venue_jp": "徳山",
+    "date": "20261217",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-156-1562",
+      "5-136-1362"
+    ]
   }
 }
