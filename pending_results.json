@@ -1,24 +1,15 @@
 {
-  "20261218_常滑_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tokoname",
+  "20261218_児島_1_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 1,
-    "venue_jp": "常滑",
+    "venue_jp": "児島",
     "date": "20261218",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "2-163-1635",
-      "6-123-1235"
-    ]
-  },
-  "20261218_多摩川_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 1,
-    "venue_jp": "多摩川",
-    "date": "20261218",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-145-1456",
-      "4-125-1256"
+      "1-2-3",
+      "1-2-6",
+      "1-3-2",
+      "1-6-2"
     ]
   }
 }
