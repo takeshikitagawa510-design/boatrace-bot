@@ -9,5 +9,16 @@
       "2-364-3645",
       "3-264-2645"
     ]
+  },
+  "20261218_蒲郡_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 10,
+    "venue_jp": "蒲郡",
+    "date": "20261218",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-162-1624",
+      "6-132-1324"
+    ]
   }
 }
