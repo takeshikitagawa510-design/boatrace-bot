@@ -9,5 +9,16 @@
       "2-163-1635",
       "6-123-1235"
     ]
+  },
+  "20261218_多摩川_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamagawa",
+    "rno": 1,
+    "venue_jp": "多摩川",
+    "date": "20261218",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-145-1456",
+      "4-125-1256"
+    ]
   }
 }
