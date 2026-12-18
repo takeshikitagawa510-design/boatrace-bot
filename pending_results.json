@@ -11,5 +11,16 @@
       "1-6-3",
       "1-4-3"
     ]
+  },
+  "20261218_三国_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 9,
+    "venue_jp": "三国",
+    "date": "20261218",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-135-1356",
+      "3-125-1256"
+    ]
   }
 }
