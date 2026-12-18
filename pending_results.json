@@ -1,15 +1,4 @@
 {
-  "20261218_宮島_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 9,
-    "venue_jp": "宮島",
-    "date": "20261218",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-641-6415",
-      "6-241-2415"
-    ]
-  },
   "20261218_鳴門_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/naruto",
     "rno": 12,
@@ -34,6 +23,30 @@
       "1-6-5",
       "1-2-6",
       "1-5-6"
+    ]
+  },
+  "20261218_多摩川_9_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tamagawa",
+    "rno": 9,
+    "venue_jp": "多摩川",
+    "date": "20261218",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-5-2",
+      "1-5-4",
+      "1-2-5",
+      "1-4-5"
+    ]
+  },
+  "20261218_児島_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 8,
+    "venue_jp": "児島",
+    "date": "20261218",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-134-1345",
+      "3-124-1245"
     ]
   }
 }
