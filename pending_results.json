@@ -1,13 +1,26 @@
 {
-  "20261218_丸亀_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/marugame",
-    "rno": 5,
-    "venue_jp": "丸亀",
+  "20261218_蒲郡_6_rate": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 6,
+    "venue_jp": "蒲郡",
     "date": "20261218",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-165-1653",
-      "6-125-1253"
+      "2-156-1563",
+      "5-126-1263"
+    ]
+  },
+  "20261218_大村_6_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/omura_sg",
+    "rno": 6,
+    "venue_jp": "大村",
+    "date": "20261218",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-3",
+      "1-6-5",
+      "1-3-6",
+      "1-5-6"
     ]
   }
 }
