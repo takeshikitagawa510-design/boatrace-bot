@@ -1,28 +1,4 @@
 {
-  "20261218_尼崎_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 4,
-    "venue_jp": "尼崎",
-    "date": "20261218",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-145-1452",
-      "4-135-1352"
-    ]
-  },
-  "20261218_尼崎_4_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 4,
-    "venue_jp": "尼崎",
-    "date": "20261218",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-3",
-      "1-5-4",
-      "1-3-5",
-      "1-4-5"
-    ]
-  },
   "20261218_三国_8_rate": {
     "clean_url": "https://boatrace-shinsum.com/mikuni",
     "rno": 8,
@@ -56,6 +32,19 @@
     "recommended_combos": [
       "2-135-1354",
       "3-125-1254"
+    ]
+  },
+  "20261218_鳴門_9_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 9,
+    "venue_jp": "鳴門",
+    "date": "20261218",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-6",
+      "1-3-4",
+      "1-6-3",
+      "1-4-3"
     ]
   }
 }
