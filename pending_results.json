@@ -1,17 +1,4 @@
 {
-  "20261218_三国_2_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 2,
-    "venue_jp": "三国",
-    "date": "20261218",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-5",
-      "1-2-4",
-      "1-5-2",
-      "1-4-2"
-    ]
-  },
   "20261218_鳴門_3_rate": {
     "clean_url": "https://boatrace-shinsum.com/naruto",
     "rno": 3,
@@ -34,6 +21,17 @@
       "1-2-4",
       "1-5-2",
       "1-4-2"
+    ]
+  },
+  "20261218_芦屋_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 3,
+    "venue_jp": "芦屋",
+    "date": "20261218",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-156-1564",
+      "5-136-1364"
     ]
   }
 }
