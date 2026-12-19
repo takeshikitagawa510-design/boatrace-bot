@@ -9,5 +9,16 @@
       "3-164-1645",
       "6-134-1345"
     ]
+  },
+  "20261219_蒲郡_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 4,
+    "venue_jp": "蒲郡",
+    "date": "20261219",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-162-1625",
+      "6-132-1325"
+    ]
   }
 }
