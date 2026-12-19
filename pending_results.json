@@ -1,15 +1,4 @@
 {
-  "20261219_多摩川_6_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 6,
-    "venue_jp": "多摩川",
-    "date": "20261219",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-165-1653",
-      "6-125-1253"
-    ]
-  },
   "20261219_戸田_6_rate": {
     "clean_url": "https://boatrace-shinsum.com/toda",
     "rno": 6,
@@ -32,6 +21,17 @@
       "1-4-2",
       "1-5-4",
       "1-2-4"
+    ]
+  },
+  "20261219_三国_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 10,
+    "venue_jp": "三国",
+    "date": "20261219",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-345-3451",
+      "3-245-2451"
     ]
   }
 }
