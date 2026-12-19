@@ -1,13 +1,26 @@
 {
-  "20261219_宮島_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
+  "20261219_多摩川_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tamagawa",
     "rno": 10,
-    "venue_jp": "宮島",
+    "venue_jp": "多摩川",
+    "date": "20261219",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-5",
+      "1-2-6",
+      "1-5-2",
+      "1-6-2"
+    ]
+  },
+  "20261219_児島_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 9,
+    "venue_jp": "児島",
     "date": "20261219",
     "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-135-1354",
-      "3-125-1254"
+      "2-134-1345",
+      "3-124-1245"
     ]
   }
 }
