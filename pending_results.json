@@ -1,15 +1,4 @@
 {
-  "20261220_芦屋_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/ashiya",
-    "rno": 11,
-    "venue_jp": "芦屋",
-    "date": "20261220",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-135-1354",
-      "3-125-1254"
-    ]
-  },
   "20261220_浜名湖_8_rate": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 8,
@@ -19,6 +8,19 @@
     "recommended_combos": [
       "4-163-1632",
       "6-143-1432"
+    ]
+  },
+  "20261220_鳴門_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/naruto",
+    "rno": 12,
+    "venue_jp": "鳴門",
+    "date": "20261220",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-5-6",
+      "1-5-4",
+      "1-6-5",
+      "1-4-5"
     ]
   }
 }
