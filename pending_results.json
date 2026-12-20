@@ -1,15 +1,4 @@
 {
-  "20261220_尼崎_12_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 12,
-    "venue_jp": "尼崎",
-    "date": "20261220",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-135-1354",
-      "3-125-1254"
-    ]
-  },
   "20261220_児島_12_rate": {
     "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 12,
