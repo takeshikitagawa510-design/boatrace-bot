@@ -1,1 +1,24 @@
-{}
+{
+  "20261220_びわこ_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 4,
+    "venue_jp": "びわこ",
+    "date": "20261220",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-164-1645",
+      "6-124-1245"
+    ]
+  },
+  "20261220_多摩川_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 4,
+    "venue_jp": "多摩川",
+    "date": "20261220",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-143-1435",
+      "4-123-1235"
+    ]
+  }
+}
