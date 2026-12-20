@@ -33,5 +33,16 @@
       "4-352-3521",
       "5-432-4321"
     ]
+  },
+  "20261220_浜名湖_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 9,
+    "venue_jp": "浜名湖",
+    "date": "20261220",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-135-1354",
+      "3-125-1254"
+    ]
   }
 }
