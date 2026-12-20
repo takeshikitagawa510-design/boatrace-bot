@@ -1,28 +1,4 @@
 {
-  "20261220_宮島_1_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 1,
-    "venue_jp": "宮島",
-    "date": "20261220",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-2",
-      "1-5-6",
-      "1-2-5",
-      "1-6-5"
-    ]
-  },
-  "20261220_多摩川_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
-    "rno": 1,
-    "venue_jp": "多摩川",
-    "date": "20261220",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "5-214-2146",
-      "6-521-5214"
-    ]
-  },
   "20261220_浜名湖_1_rate": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 1,
