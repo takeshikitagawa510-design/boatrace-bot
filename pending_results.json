@@ -1,15 +1,4 @@
 {
-  "20261220_浜名湖_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 8,
-    "venue_jp": "浜名湖",
-    "date": "20261220",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-163-1632",
-      "6-143-1432"
-    ]
-  },
   "20261220_鳴門_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/naruto",
     "rno": 12,
@@ -21,6 +10,17 @@
       "1-5-4",
       "1-6-5",
       "1-4-5"
+    ]
+  },
+  "20261220_児島_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 8,
+    "venue_jp": "児島",
+    "date": "20261220",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1346",
+      "3-124-1246"
     ]
   }
 }
