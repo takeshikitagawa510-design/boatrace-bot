@@ -10,17 +10,6 @@
       "3-124-1246"
     ]
   },
-  "20261221_尼崎_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 3,
-    "venue_jp": "尼崎",
-    "date": "20261221",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
   "20261221_浜名湖_4_rate": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 4,
@@ -30,6 +19,17 @@
     "recommended_combos": [
       "4-153-1532",
       "5-143-1432"
+    ]
+  },
+  "20261221_戸田_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 4,
+    "venue_jp": "戸田",
+    "date": "20261221",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-615-6153",
+      "6-215-2153"
     ]
   }
 }
