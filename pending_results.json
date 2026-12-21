@@ -9,5 +9,18 @@
       "2-461-4615",
       "4-261-2615"
     ]
+  },
+  "20261221_尼崎_10_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/amagasaki",
+    "rno": 10,
+    "venue_jp": "尼崎",
+    "date": "20261221",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-6",
+      "1-4-2",
+      "1-6-4",
+      "1-2-4"
+    ]
   }
 }
