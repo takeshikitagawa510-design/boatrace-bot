@@ -1,24 +1,13 @@
 {
-  "20261221_児島_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kojima",
-    "rno": 2,
-    "venue_jp": "児島",
+  "20261221_浜名湖_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 3,
+    "venue_jp": "浜名湖",
     "date": "20261221",
     "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
-  "20261221_びわこ_3_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 3,
-    "venue_jp": "びわこ",
-    "date": "20261221",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "3-152-1524",
-      "5-132-1324"
+      "2-134-1345",
+      "3-124-1245"
     ]
   }
 }
