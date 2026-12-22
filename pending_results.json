@@ -9,5 +9,16 @@
       "2-361-3614",
       "3-261-2614"
     ]
+  },
+  "20261222_若松_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 1,
+    "venue_jp": "若松",
+    "date": "20261222",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-164-1645",
+      "6-124-1245"
+    ]
   }
 }
