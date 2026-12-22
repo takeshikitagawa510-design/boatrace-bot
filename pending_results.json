@@ -1,26 +1,24 @@
 {
-  "20261222_芦屋_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/ashiya",
-    "rno": 7,
-    "venue_jp": "芦屋",
+  "20261222_児島_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 4,
+    "venue_jp": "児島",
     "date": "20261222",
-    "alert_type": "🌟 超抜シグナル到来！",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-163-1635",
-      "6-123-1235"
+      "2-143-1435",
+      "4-123-1235"
     ]
   },
-  "20261222_常滑_5_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tokoname",
-    "rno": 5,
-    "venue_jp": "常滑",
+  "20261222_芦屋_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 8,
+    "venue_jp": "芦屋",
     "date": "20261222",
-    "alert_type": "厳選イン逃げ鉄板",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "1-5-2",
-      "1-5-6",
-      "1-2-5",
-      "1-6-5"
+      "4-162-1625",
+      "6-142-1425"
     ]
   }
 }
