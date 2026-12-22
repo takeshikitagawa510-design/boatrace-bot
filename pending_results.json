@@ -20,5 +20,27 @@
       "3-164-1642",
       "6-134-1342"
     ]
+  },
+  "20261222_戸田_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 7,
+    "venue_jp": "戸田",
+    "date": "20261222",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-145-1453",
+      "4-125-1253"
+    ]
+  },
+  "20261222_常滑_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 8,
+    "venue_jp": "常滑",
+    "date": "20261222",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-145-1453",
+      "4-125-1253"
+    ]
   }
 }
