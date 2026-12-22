@@ -9,5 +9,18 @@
       "2-163-1635",
       "6-123-1235"
     ]
+  },
+  "20261222_浜名湖_11_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 11,
+    "venue_jp": "浜名湖",
+    "date": "20261222",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-2",
+      "1-6-5",
+      "1-2-6",
+      "1-5-6"
+    ]
   }
 }
