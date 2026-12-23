@@ -1,15 +1,4 @@
 {
-  "20261223_桐生_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kiryu",
-    "rno": 5,
-    "venue_jp": "桐生",
-    "date": "20261223",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-152-1526",
-      "5-142-1426"
-    ]
-  },
   "20261223_下関_6_tettan": {
     "clean_url": "https://boatrace-shinsum.com/shimonoseki",
     "rno": 6,
