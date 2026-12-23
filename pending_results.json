@@ -1,26 +1,4 @@
 {
-  "20261223_常滑_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tokoname",
-    "rno": 9,
-    "venue_jp": "常滑",
-    "date": "20261223",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-135-1356",
-      "3-125-1256"
-    ]
-  },
-  "20261223_尼崎_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 8,
-    "venue_jp": "尼崎",
-    "date": "20261223",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-345-3451",
-      "3-245-2451"
-    ]
-  },
   "20261223_徳山_12_rate": {
     "clean_url": "https://boatrace-shinsum.com/tokuyama",
     "rno": 12,
@@ -56,6 +34,17 @@
       "1-6-2",
       "1-5-6",
       "1-2-6"
+    ]
+  },
+  "20261223_浜名湖_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 9,
+    "venue_jp": "浜名湖",
+    "date": "20261223",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-145-1456",
+      "4-125-1256"
     ]
   }
 }
