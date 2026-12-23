@@ -20,5 +20,29 @@
       "2-345-3451",
       "3-245-2451"
     ]
+  },
+  "20261223_徳山_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 12,
+    "venue_jp": "徳山",
+    "date": "20261223",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-134-1345",
+      "3-124-1245"
+    ]
+  },
+  "20261223_徳山_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 12,
+    "venue_jp": "徳山",
+    "date": "20261223",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-5",
+      "1-2-3",
+      "1-5-2",
+      "1-3-2"
+    ]
   }
 }
