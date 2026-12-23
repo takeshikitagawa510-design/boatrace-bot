@@ -1,15 +1,4 @@
 {
-  "20261223_丸亀_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/marugame",
-    "rno": 1,
-    "venue_jp": "丸亀",
-    "date": "20261223",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-341-3416",
-      "3-241-2416"
-    ]
-  },
   "20261223_浜名湖_11_tettan": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 11,
@@ -32,6 +21,30 @@
     "recommended_combos": [
       "4-165-1652",
       "6-145-1452"
+    ]
+  },
+  "20261223_びわこ_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 12,
+    "venue_jp": "びわこ",
+    "date": "20261223",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-4",
+      "1-6-5",
+      "1-4-6",
+      "1-5-6"
+    ]
+  },
+  "20261223_児島_11_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kojima",
+    "rno": 11,
+    "venue_jp": "児島",
+    "date": "20261223",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-156-1562",
+      "5-136-1362"
     ]
   }
 }
