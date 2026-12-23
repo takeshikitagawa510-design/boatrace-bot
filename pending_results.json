@@ -1,17 +1,4 @@
 {
-  "20261223_浜名湖_11_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 11,
-    "venue_jp": "浜名湖",
-    "date": "20261223",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-2",
-      "1-5-6",
-      "1-2-5",
-      "1-6-5"
-    ]
-  },
   "20261223_尼崎_11_rate": {
     "clean_url": "https://boatrace-shinsum.com/amagasaki",
     "rno": 11,
@@ -45,6 +32,19 @@
     "recommended_combos": [
       "3-156-1562",
       "5-136-1362"
+    ]
+  },
+  "20261223_常滑_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 12,
+    "venue_jp": "常滑",
+    "date": "20261223",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-5",
+      "1-6-4",
+      "1-5-6",
+      "1-4-6"
     ]
   }
 }
