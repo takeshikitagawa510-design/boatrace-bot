@@ -22,5 +22,40 @@
       "1-4-6",
       "1-3-6"
     ]
+  },
+  "20261223_徳山_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 9,
+    "venue_jp": "徳山",
+    "date": "20261223",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-126-1265",
+      "6-132-1325"
+    ]
+  },
+  "20261223_徳山_9_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 9,
+    "venue_jp": "徳山",
+    "date": "20261223",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-3-2",
+      "1-3-6",
+      "1-2-3",
+      "1-6-3"
+    ]
+  },
+  "20261223_芦屋_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 9,
+    "venue_jp": "芦屋",
+    "date": "20261223",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-143-1436",
+      "4-123-1236"
+    ]
   }
 }
