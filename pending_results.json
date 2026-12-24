@@ -9,5 +9,16 @@
       "4-153-1536",
       "5-143-1436"
     ]
+  },
+  "20261224_桐生_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kiryu",
+    "rno": 5,
+    "venue_jp": "桐生",
+    "date": "20261224",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-142-1425",
+      "4-132-1325"
+    ]
   }
 }
