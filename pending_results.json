@@ -1,13 +1,13 @@
 {
-  "20261224_びわこ_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
+  "20261224_戸田_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
     "rno": 5,
-    "venue_jp": "びわこ",
+    "venue_jp": "戸田",
     "date": "20261224",
-    "alert_type": "🌟 超抜シグナル到来！",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-136-1364",
-      "3-126-1264"
+      "3-145-1452",
+      "4-135-1352"
     ]
   }
 }
