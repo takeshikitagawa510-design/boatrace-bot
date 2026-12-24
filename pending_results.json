@@ -9,5 +9,16 @@
       "3-452-4521",
       "4-352-3521"
     ]
+  },
+  "20261224_びわこ_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/biwako",
+    "rno": 12,
+    "venue_jp": "びわこ",
+    "date": "20261224",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-153-1534",
+      "5-123-1234"
+    ]
   }
 }
