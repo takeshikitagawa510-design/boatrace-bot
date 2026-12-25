@@ -20,5 +20,18 @@
       "4-513-5132",
       "5-413-4132"
     ]
+  },
+  "20261225_常滑_4_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 4,
+    "venue_jp": "常滑",
+    "date": "20261225",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-5",
+      "1-2-6",
+      "1-5-2",
+      "1-6-2"
+    ]
   }
 }
