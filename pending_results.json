@@ -1,15 +1,4 @@
 {
-  "20261225_びわこ_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 11,
-    "venue_jp": "びわこ",
-    "date": "20261225",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-146-1465",
-      "4-126-1265"
-    ]
-  },
   "20261225_宮島_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/miyajima",
     "rno": 12,
