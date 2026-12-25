@@ -1,35 +1,13 @@
 {
-  "20261225_びわこ_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/biwako",
-    "rno": 8,
-    "venue_jp": "びわこ",
+  "20261225_宮島_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 9,
+    "venue_jp": "宮島",
     "date": "20261225",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "3-154-1546",
-      "5-134-1346"
-    ]
-  },
-  "20261225_福岡_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 7,
-    "venue_jp": "福岡",
-    "date": "20261225",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-154-1546",
-      "5-124-1246"
-    ]
-  },
-  "20261225_徳山_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tokuyama",
-    "rno": 11,
-    "venue_jp": "徳山",
-    "date": "20261225",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-165-1652",
-      "6-145-1452"
+      "2-134-1346",
+      "3-124-1246"
     ]
   }
 }
