@@ -35,5 +35,16 @@
       "1-4-2",
       "1-5-2"
     ]
+  },
+  "20261225_福岡_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/fukuoka",
+    "rno": 4,
+    "venue_jp": "福岡",
+    "date": "20261225",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-135-1354",
+      "3-125-1254"
+    ]
   }
 }
