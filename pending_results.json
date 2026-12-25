@@ -1,26 +1,4 @@
 {
-  "20261225_三国_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 7,
-    "venue_jp": "三国",
-    "date": "20261225",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-156-1562",
-      "5-146-1462"
-    ]
-  },
-  "20261225_宮島_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/miyajima",
-    "rno": 4,
-    "venue_jp": "宮島",
-    "date": "20261225",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "4-513-5132",
-      "5-413-4132"
-    ]
-  },
   "20261225_常滑_4_tettan": {
     "clean_url": "https://boatrace-shinsum.com/tokoname",
     "rno": 4,
