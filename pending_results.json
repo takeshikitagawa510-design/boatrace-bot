@@ -1,15 +1,4 @@
 {
-  "20261225_常滑_12_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tokoname",
-    "rno": 12,
-    "venue_jp": "常滑",
-    "date": "20261225",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
   "20261225_尼崎_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/amagasaki",
     "rno": 12,
@@ -32,6 +21,17 @@
     "recommended_combos": [
       "5-412-4126",
       "6-541-5412"
+    ]
+  },
+  "20261225_福岡_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/fukuoka",
+    "rno": 12,
+    "venue_jp": "福岡",
+    "date": "20261225",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-154-1546",
+      "5-124-1246"
     ]
   }
 }
