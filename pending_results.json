@@ -1,13 +1,15 @@
 {
-  "20261225_福岡_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 4,
-    "venue_jp": "福岡",
+  "20261225_宮島_6_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 6,
+    "venue_jp": "宮島",
     "date": "20261225",
-    "alert_type": "🌟 超抜シグナル到来！",
+    "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "2-135-1354",
-      "3-125-1254"
+      "1-5-6",
+      "1-5-2",
+      "1-6-5",
+      "1-2-5"
     ]
   }
 }
