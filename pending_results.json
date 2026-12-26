@@ -1,13 +1,13 @@
 {
-  "20261226_尼崎_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/amagasaki",
-    "rno": 9,
-    "venue_jp": "尼崎",
+  "20261226_平和島_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/heiwajima",
+    "rno": 10,
+    "venue_jp": "平和島",
     "date": "20261226",
     "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "2-143-1436",
-      "4-123-1236"
+      "2-136-1364",
+      "3-126-1264"
     ]
   }
 }
