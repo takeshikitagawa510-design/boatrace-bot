@@ -1,17 +1,4 @@
 {
-  "20261227_蒲郡_11_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/gamagori",
-    "rno": 11,
-    "venue_jp": "蒲郡",
-    "date": "20261227",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-3-2",
-      "1-3-5",
-      "1-2-3",
-      "1-5-3"
-    ]
-  },
   "20261227_桐生_11_rate": {
     "clean_url": "https://boatrace-shinsum.com/kiryu",
     "rno": 11,
@@ -21,6 +8,30 @@
     "recommended_combos": [
       "2-345-3456",
       "3-245-2456"
+    ]
+  },
+  "20261227_若松_11_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 11,
+    "venue_jp": "若松",
+    "date": "20261227",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-564-5641",
+      "5-264-2641"
+    ]
+  },
+  "20261227_大村_11_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/omura",
+    "rno": 11,
+    "venue_jp": "大村",
+    "date": "20261227",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-4",
+      "1-2-5",
+      "1-4-2",
+      "1-5-2"
     ]
   }
 }
