@@ -1,15 +1,4 @@
 {
-  "20261227_桐生_11_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kiryu",
-    "rno": 11,
-    "venue_jp": "桐生",
-    "date": "20261227",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-345-3456",
-      "3-245-2456"
-    ]
-  },
   "20261227_若松_11_rate": {
     "clean_url": "https://boatrace-shinsum.com/wakamatsu",
     "rno": 11,
