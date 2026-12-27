@@ -9,5 +9,29 @@
       "2-341-3416",
       "3-241-2416"
     ]
+  },
+  "20261227_桐生_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kiryu",
+    "rno": 5,
+    "venue_jp": "桐生",
+    "date": "20261227",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-412-4125",
+      "4-312-3125"
+    ]
+  },
+  "20261227_大村_5_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/omura",
+    "rno": 5,
+    "venue_jp": "大村",
+    "date": "20261227",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-4-2",
+      "1-4-6",
+      "1-2-4",
+      "1-6-4"
+    ]
   }
 }
