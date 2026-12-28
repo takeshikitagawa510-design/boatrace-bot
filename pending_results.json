@@ -1,17 +1,4 @@
 {
-  "20261228_鳴門_5_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/naruto",
-    "rno": 5,
-    "venue_jp": "鳴門",
-    "date": "20261228",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-5-6",
-      "1-5-2",
-      "1-6-5",
-      "1-2-5"
-    ]
-  },
   "20261228_徳山_5_rate": {
     "clean_url": "https://boatrace-shinsum.com/tokuyama",
     "rno": 5,
@@ -43,6 +30,19 @@
     "recommended_combos": [
       "2-145-1456",
       "4-125-1256"
+    ]
+  },
+  "20261228_宮島_2_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 2,
+    "venue_jp": "宮島",
+    "date": "20261228",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-4",
+      "1-6-5",
+      "1-4-6",
+      "1-5-6"
     ]
   }
 }
