@@ -22,5 +22,27 @@
       "2-146-1465",
       "4-126-1265"
     ]
+  },
+  "20261228_三国_5_rate": {
+    "clean_url": "https://boatrace-shinsum.com/mikuni",
+    "rno": 5,
+    "venue_jp": "三国",
+    "date": "20261228",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-156-1563",
+      "5-126-1263"
+    ]
+  },
+  "20261228_多摩川_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamagawa",
+    "rno": 1,
+    "venue_jp": "多摩川",
+    "date": "20261228",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-145-1456",
+      "4-125-1256"
+    ]
   }
 }
