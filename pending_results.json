@@ -1,26 +1,4 @@
 {
-  "20261229_芦屋_6_rate": {
-    "clean_url": "https://boatrace-shinsum.com/ashiya",
-    "rno": 6,
-    "venue_jp": "芦屋",
-    "date": "20261229",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-136-1365",
-      "3-126-1265"
-    ]
-  },
-  "20261229_三国_6_rate": {
-    "clean_url": "https://boatrace-shinsum.com/mikuni",
-    "rno": 6,
-    "venue_jp": "三国",
-    "date": "20261229",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "4-163-1632",
-      "6-143-1432"
-    ]
-  },
   "20261229_戸田_2_rate": {
     "clean_url": "https://boatrace-shinsum.com/toda",
     "rno": 2,
