@@ -1,26 +1,13 @@
 {
-  "20261229_多摩川_10_rate": {
-    "clean_url": "https://boatrace-shinsum.com/tamagawa",
+  "20261229_平和島_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/heiwajima",
     "rno": 10,
-    "venue_jp": "多摩川",
+    "venue_jp": "平和島",
     "date": "20261229",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-364-3641",
-      "3-264-2641"
-    ]
-  },
-  "20261229_福岡_9_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/fukuoka",
-    "rno": 9,
-    "venue_jp": "福岡",
-    "date": "20261229",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-6",
-      "1-2-5",
-      "1-6-2",
-      "1-5-2"
+      "3-156-1564",
+      "5-136-1364"
     ]
   }
 }
