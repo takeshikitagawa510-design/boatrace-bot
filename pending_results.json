@@ -1,26 +1,15 @@
 {
-  "20261229_鳴門_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/naruto",
+  "20261229_芦屋_4_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
     "rno": 4,
-    "venue_jp": "鳴門",
-    "date": "20261229",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
-  "20261229_鳴門_4_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/naruto",
-    "rno": 4,
-    "venue_jp": "鳴門",
+    "venue_jp": "芦屋",
     "date": "20261229",
     "alert_type": "厳選イン逃げ鉄板",
     "recommended_combos": [
-      "1-2-3",
-      "1-2-4",
-      "1-3-2",
-      "1-4-2"
+      "1-2-6",
+      "1-2-5",
+      "1-6-2",
+      "1-5-2"
     ]
   }
 }
