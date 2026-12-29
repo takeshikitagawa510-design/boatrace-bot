@@ -1,26 +1,4 @@
 {
-  "20261229_芦屋_12_rate": {
-    "clean_url": "https://boatrace-shinsum.com/ashiya",
-    "rno": 12,
-    "venue_jp": "芦屋",
-    "date": "20261229",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-453-4536",
-      "4-253-2536"
-    ]
-  },
-  "20261229_戸田_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/toda",
-    "rno": 9,
-    "venue_jp": "戸田",
-    "date": "20261229",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "データ不足により算出不可",
-      "対象なし"
-    ]
-  },
   "20261229_三国_12_rate": {
     "clean_url": "https://boatrace-shinsum.com/mikuni",
     "rno": 12,
@@ -41,6 +19,19 @@
     "recommended_combos": [
       "2-364-3641",
       "3-264-2641"
+    ]
+  },
+  "20261229_福岡_9_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/fukuoka",
+    "rno": 9,
+    "venue_jp": "福岡",
+    "date": "20261229",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-2-6",
+      "1-2-5",
+      "1-6-2",
+      "1-5-2"
     ]
   }
 }
