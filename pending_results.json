@@ -10,17 +10,6 @@
       "3-124-1245"
     ]
   },
-  "20261229_下関_7_rate": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 7,
-    "venue_jp": "下関",
-    "date": "20261229",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "3-451-4516",
-      "4-351-3516"
-    ]
-  },
   "20261229_大村_7_tettan": {
     "clean_url": "https://boatrace-shinsum.com/omura",
     "rno": 7,
@@ -32,6 +21,17 @@
       "1-2-6",
       "1-3-2",
       "1-6-2"
+    ]
+  },
+  "20261229_若松_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/wakamatsu",
+    "rno": 7,
+    "venue_jp": "若松",
+    "date": "20261229",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-164-1643",
+      "6-124-1243"
     ]
   }
 }
