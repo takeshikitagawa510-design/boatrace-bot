@@ -11,5 +11,16 @@
       "1-4-2",
       "1-6-2"
     ]
+  },
+  "20261229_浜名湖_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
+    "rno": 12,
+    "venue_jp": "浜名湖",
+    "date": "20261229",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-345-3456",
+      "3-245-2456"
+    ]
   }
 }
