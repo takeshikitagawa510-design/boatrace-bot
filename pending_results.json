@@ -1,1 +1,24 @@
-{}
+{
+  "20261229_桐生_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kiryu",
+    "rno": 7,
+    "venue_jp": "桐生",
+    "date": "20261229",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1345",
+      "3-124-1245"
+    ]
+  },
+  "20261229_下関_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
+    "rno": 7,
+    "venue_jp": "下関",
+    "date": "20261229",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "3-451-4516",
+      "4-351-3516"
+    ]
+  }
+}
