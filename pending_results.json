@@ -46,5 +46,16 @@
       "1-2-3",
       "1-4-3"
     ]
+  },
+  "20261229_下関_1_rate": {
+    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
+    "rno": 1,
+    "venue_jp": "下関",
+    "date": "20261229",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-564-5641",
+      "5-264-2641"
+    ]
   }
 }
