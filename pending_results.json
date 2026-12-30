@@ -57,5 +57,40 @@
       "3-542-5421",
       "5-342-3421"
     ]
+  },
+  "20261230_戸田_12_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 12,
+    "venue_jp": "戸田",
+    "date": "20261230",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "3-145-1452",
+      "4-135-1352"
+    ]
+  },
+  "20261230_戸田_12_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 12,
+    "venue_jp": "戸田",
+    "date": "20261230",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-5-4",
+      "1-5-3",
+      "1-4-5",
+      "1-3-5"
+    ]
+  },
+  "20261230_桐生_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/kiryu",
+    "rno": 2,
+    "venue_jp": "桐生",
+    "date": "20261230",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-364-3645",
+      "3-264-2645"
+    ]
   }
 }
