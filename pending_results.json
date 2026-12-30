@@ -12,17 +12,15 @@
       "1-2-5"
     ]
   },
-  "20261230_桐生_6_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/kiryu",
-    "rno": 6,
-    "venue_jp": "桐生",
+  "20261230_下関_7_rate": {
+    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
+    "rno": 7,
+    "venue_jp": "下関",
     "date": "20261230",
-    "alert_type": "厳選イン逃げ鉄板",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
     "recommended_combos": [
-      "1-4-5",
-      "1-4-2",
-      "1-5-4",
-      "1-2-4"
+      "2-145-1453",
+      "4-125-1253"
     ]
   }
 }
