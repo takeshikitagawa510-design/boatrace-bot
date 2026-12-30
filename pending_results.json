@@ -1,15 +1,4 @@
 {
-  "20261230_丸亀_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/marugame",
-    "rno": 8,
-    "venue_jp": "丸亀",
-    "date": "20261230",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-143-1435",
-      "4-123-1235"
-    ]
-  },
   "20261230_桐生_8_rate": {
     "clean_url": "https://boatrace-shinsum.com/kiryu",
     "rno": 8,
@@ -19,6 +8,17 @@
     "recommended_combos": [
       "2-345-3451",
       "3-245-2451"
+    ]
+  },
+  "20261230_下関_9_rate": {
+    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
+    "rno": 9,
+    "venue_jp": "下関",
+    "date": "20261230",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-136-1365",
+      "3-126-1265"
     ]
   }
 }
