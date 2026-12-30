@@ -1,15 +1,4 @@
 {
-  "20261230_戸田_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/toda",
-    "rno": 2,
-    "venue_jp": "戸田",
-    "date": "20261230",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "5-163-1634",
-      "6-153-1534"
-    ]
-  },
   "20261230_児島_2_rate": {
     "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 2,
@@ -52,6 +41,17 @@
     "recommended_combos": [
       "3-456-4561",
       "4-356-3561"
+    ]
+  },
+  "20261230_多摩川_3_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tamakawa",
+    "rno": 3,
+    "venue_jp": "多摩川",
+    "date": "20261230",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "2-135-1356",
+      "3-125-1256"
     ]
   }
 }
