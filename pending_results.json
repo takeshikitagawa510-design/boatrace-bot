@@ -33,5 +33,40 @@
       "2-135-1354",
       "3-125-1254"
     ]
+  },
+  "20261231_戸田_4_rate": {
+    "clean_url": "https://boatrace-shinsum.com/toda",
+    "rno": 4,
+    "venue_jp": "戸田",
+    "date": "20261231",
+    "alert_type": "🌟 超抜シグナル到来！",
+    "recommended_combos": [
+      "4-153-1532",
+      "5-143-1432"
+    ]
+  },
+  "20261231_徳山_8_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokuyama",
+    "rno": 8,
+    "venue_jp": "徳山",
+    "date": "20261231",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-136-1365",
+      "3-126-1265"
+    ]
+  },
+  "20261231_常滑_5_tettan": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 5,
+    "venue_jp": "常滑",
+    "date": "20261231",
+    "alert_type": "厳選イン逃げ鉄板",
+    "recommended_combos": [
+      "1-6-5",
+      "1-6-2",
+      "1-5-6",
+      "1-2-6"
+    ]
   }
 }
