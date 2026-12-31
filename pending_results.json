@@ -1,13 +1,13 @@
 {
-  "20261231_唐津_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/karatsu",
-    "rno": 5,
-    "venue_jp": "唐津",
+  "20261231_常滑_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/tokoname",
+    "rno": 2,
+    "venue_jp": "常滑",
     "date": "20261231",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-346-3461",
-      "3-246-2461"
+      "2-345-3456",
+      "3-245-2456"
     ]
   }
 }
