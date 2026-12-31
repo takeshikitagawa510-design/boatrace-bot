@@ -1,39 +1,4 @@
 {
-  "20261231_唐津_12_rate": {
-    "clean_url": "https://boatrace-shinsum.com/karatsu",
-    "rno": 12,
-    "venue_jp": "唐津",
-    "date": "20261231",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-134-1346",
-      "3-124-1246"
-    ]
-  },
-  "20261231_多摩川_9_tettan": {
-    "clean_url": "https://boatrace-shinsum.com/tamakawa",
-    "rno": 9,
-    "venue_jp": "多摩川",
-    "date": "20261231",
-    "alert_type": "厳選イン逃げ鉄板",
-    "recommended_combos": [
-      "1-2-5",
-      "1-2-6",
-      "1-5-2",
-      "1-6-2"
-    ]
-  },
-  "20261231_児島_8_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kojima",
-    "rno": 8,
-    "venue_jp": "児島",
-    "date": "20261231",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-136-1364",
-      "3-126-1264"
-    ]
-  },
   "20261231_芦屋_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/ashiya",
     "rno": 12,
