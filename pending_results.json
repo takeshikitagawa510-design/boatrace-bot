@@ -1,15 +1,4 @@
 {
-  "20261231_丸亀_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/marugame",
-    "rno": 1,
-    "venue_jp": "丸亀",
-    "date": "20261231",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-135-1354",
-      "3-125-1254"
-    ]
-  },
   "20261231_宮島_12_tettan": {
     "clean_url": "https://boatrace-shinsum.com/miyajima",
     "rno": 12,
