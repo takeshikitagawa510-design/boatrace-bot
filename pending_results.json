@@ -1,15 +1,4 @@
 {
-  "20270102_児島_2_rate": {
-    "clean_url": "https://boatrace-shinsum.com/kojima",
-    "rno": 2,
-    "venue_jp": "児島",
-    "date": "20270102",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-135-1354",
-      "3-125-1254"
-    ]
-  },
   "20270102_浜名湖_3_rate": {
     "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
     "rno": 3,
