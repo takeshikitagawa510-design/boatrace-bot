@@ -1,13 +1,13 @@
 {
-  "20270102_下関_5_rate": {
-    "clean_url": "https://boatrace-shinsum.com/shimonoseki",
-    "rno": 5,
-    "venue_jp": "下関",
+  "20270102_蒲郡_6_rate": {
+    "clean_url": "https://boatrace-shinsum.com/gamagori",
+    "rno": 6,
+    "venue_jp": "蒲郡",
     "date": "20270102",
     "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "3-146-1462",
-      "4-136-1362"
+      "2-134-1345",
+      "3-124-1245"
     ]
   }
 }
