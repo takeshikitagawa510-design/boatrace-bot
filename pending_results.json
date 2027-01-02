@@ -1,26 +1,4 @@
 {
-  "20270102_芦屋_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/ashiya",
-    "rno": 4,
-    "venue_jp": "芦屋",
-    "date": "20270102",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "2-134-1345",
-      "3-124-1245"
-    ]
-  },
-  "20270102_鳴門_4_rate": {
-    "clean_url": "https://boatrace-shinsum.com/naruto",
-    "rno": 4,
-    "venue_jp": "鳴門",
-    "date": "20270102",
-    "alert_type": "🔥 イン波乱警戒シグナル！",
-    "recommended_combos": [
-      "5-164-1642",
-      "6-154-1542"
-    ]
-  },
   "20270102_唐津_4_rate": {
     "clean_url": "https://boatrace-shinsum.com/karatsu",
     "rno": 4,
