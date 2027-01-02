@@ -1,15 +1,4 @@
 {
-  "20270102_唐津_9_rate": {
-    "clean_url": "https://boatrace-shinsum.com/karatsu",
-    "rno": 9,
-    "venue_jp": "唐津",
-    "date": "20270102",
-    "alert_type": "🌟 超抜シグナル到来！",
-    "recommended_combos": [
-      "2-136-1365",
-      "3-126-1265"
-    ]
-  },
   "20270102_児島_5_rate": {
     "clean_url": "https://boatrace-shinsum.com/kojima",
     "rno": 5,
@@ -30,6 +19,17 @@
     "recommended_combos": [
       "2-365-3651",
       "3-265-2651"
+    ]
+  },
+  "20270102_芦屋_10_rate": {
+    "clean_url": "https://boatrace-shinsum.com/ashiya",
+    "rno": 10,
+    "venue_jp": "芦屋",
+    "date": "20270102",
+    "alert_type": "🔥 イン波乱警戒シグナル！",
+    "recommended_combos": [
+      "2-134-1345",
+      "3-124-1245"
     ]
   }
 }
