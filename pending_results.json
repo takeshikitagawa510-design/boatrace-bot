@@ -1,13 +1,13 @@
 {
-  "20270102_浜名湖_1_rate": {
-    "clean_url": "https://boatrace-shinsum.com/hamanako_sg",
-    "rno": 1,
-    "venue_jp": "浜名湖",
+  "20270102_宮島_2_rate": {
+    "clean_url": "https://boatrace-shinsum.com/miyajima",
+    "rno": 2,
+    "venue_jp": "宮島",
     "date": "20270102",
     "alert_type": "🌟 超抜シグナル到来！",
     "recommended_combos": [
-      "2-356-3564",
-      "3-256-2564"
+      "データ不足により算出不可",
+      "対象なし"
     ]
   }
 }
